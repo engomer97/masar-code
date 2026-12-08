@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101218">
+  <meta name="description" content="تعلّم البرمجة بالعربية مع مسارات مرتّبة وأمثلة وتمارين قصيرة.">
+  <title>مسار كود | تعلّم البرمجة بالعربية</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="courses.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">انتقل إلى المحتوى</a>
+  <header class="top">
+    <a href="#" class="brand" aria-label="مسار كود، الرئيسية"><span class="brand-icon" dir="ltr">&lt;/&gt;</span><strong>مسار<span> كود</span></strong></a>
+    <button class="search-open" id="open-search"><i data-icon="search"></i><span>ابحث عن لغة أو درس...</span><kbd dir="ltr">Ctrl K</kbd></button>
+    <a class="progress-top" href="codes.html" aria-label="مكتبة الأكواد"><i data-icon="code"></i><span>الأكواد</span></a>
+    <button class="progress-top" id="open-progress" aria-label="تقدّمي"><i data-icon="bookmark"></i><span>تقدّمي</span></button>
+  </header>
+  <div class="layout">
+    <aside class="side">
+      <nav aria-label="أقسام المنصة">
+        <div class="side-label">التعلّم</div>
+        <a class="side-link current" href="#"><i data-icon="home"></i> الرئيسية</a>
+        <a class="side-link" href="#catalog"><i data-icon="grid"></i> المسارات</a>
+        <a class="side-link" href="codes.html"><i data-icon="code"></i> مكتبة الأكواد</a>
+        <button class="side-link" id="side-progress"><i data-icon="bookmark"></i> تقدّمي</button>
+        <div class="side-label divided">ابدأ من هنا</div>
+        <div class="quick" id="quick"></div>
+      </nav>
+    </aside>
+    <main id="content" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><i data-icon="spark"></i> منصّتك العربية لتعلّم البرمجة</div>
+          <h1 id="hero-title">تعلّم البرمجة<br><em>خطوة بخطوة.</em></h1>
+          <p>اختر مسارك، وافهم كل مفهوم بمثال عملي، وطبّق ما تعلّمته بتمارين قصيرة.</p>
+          <a class="primary" href="#catalog"><i data-icon="grid"></i> استكشف المسارات</a>
+        </div>
+        <div class="editor" dir="ltr">
+          <div class="editor-top"><span class="lights" aria-hidden="true"><b></b><b></b><b></b></span><span class="filename">hello.py</span><span class="editor-tag">PYTHON</span></div>
+          <pre aria-label="مثال بلغة بايثون"><code><span><b>1</b><em># Your first steps in Python</em></span><span><b>2</b><strong>def</strong> <mark>greet</mark>(name):</span><span><b>3</b>    <strong>return</strong> f<span class="green">"Hello, {name}!"</span></span><span><b>4</b></span><span><b>5</b><mark>print</mark>(greet(<span class="green">"World"</span>))</span></code></pre>
+          <div class="terminal"><button id="run-demo" dir="rtl"><i data-icon="play"></i> عرض الناتج</button><output id="demo-result" aria-live="polite">Hello, World!</output></div>
+        </div>
+      </section>
+      <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+        <div class="section-head"><div><h2 id="catalog-title">مسارات التعلّم</h2><p>اختر تقنية وتعلّمها بالأمثلة والتمارين داخل المنصة.</p></div><span class="count" id="catalog-count"></span></div>
+        <div class="filters" id="filters" aria-label="تصنيفات المسارات"></div>
+        <div class="cards" id="cards"></div>
+        <button class="more" id="show-more" hidden>عرض المسارات الأخرى</button>
+      </section>
+      <footer><a href="#" class="foot-brand">مسار كود</a><a href="codes.html">مكتبة الأكواد وملفات GitHub</a></footer>
+    </main>
+  </div>
+  <dialog id="search-dialog" aria-label="البحث"><div class="dialog-top search-box"><i data-icon="search"></i><input id="query" type="search" placeholder="ابحث عن لغة أو درس..." aria-label="ابحث عن لغة أو درس" autocomplete="off"><button class="close" data-close aria-label="إغلاق">×</button></div><div id="search-results" class="results" aria-live="polite"></div></dialog>
+  <dialog id="course-dialog" class="lesson-dialog" aria-labelledby="course-heading"><div id="course-view"></div></dialog>
+  <dialog id="progress-dialog" aria-labelledby="progress-heading"><div class="dialog-top"><h2 id="progress-heading">تقدّمي</h2><button class="close" data-close aria-label="إغلاق">×</button></div><div id="progress-view" class="results"></div></dialog>
+</body>
+</html>
